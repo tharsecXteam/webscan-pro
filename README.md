@@ -22,5 +22,5 @@ A simple Python script that fetches a webpage, extracts the title, headings, and
    git clone https://github.com/tharsecXteam/webscan-pro.git
    cd webscan-pro
    pip3 install -r requirements.txt --break-system-packages
-   python3 webripper-pro.py
+   python3 webscan-pro.py
 ## BOOM
