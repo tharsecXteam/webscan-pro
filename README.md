@@ -1,5 +1,5 @@
 # webscan-pro
-# webripper-pro
+
 # Web Scraper with Colored Output
 
 A simple Python script that fetches a webpage, extracts the title, headings, and links, and displays them with colored output using `colorama`.
